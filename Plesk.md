@@ -9,4 +9,5 @@ Abrir puertos:
 `./remotemysql.sh`
 
 Comprobar si el puerto está abierto a través de telnet: 
-$ telnet 91.191.158.78 3306
+$ telnet XX.XXX.XX.XX 3306 (Puerto)
+Más info: https://support.plesk.com/hc/en-us/articles/213904365-How-to-enable-remote-access-to-MySQL-service-on-Plesk-server
