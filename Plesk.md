@@ -4,3 +4,6 @@ Abrir puertos:
 `unzip remotemysql.zip`
 `chmod +x remotemysql.sh`
 `./remotemysql.sh`
+
+Comprobar si el puerto está abierto a través de telnet: 
+$ telnet 91.191.158.78 3306
