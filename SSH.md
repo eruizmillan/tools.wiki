@@ -7,3 +7,4 @@ Si no estás seguro del nombre del archivo o quieres buscar por un resultado par
 `find . -name "myFile*"`
 
 [Más comandos SSH](https://fortinux.gitbooks.io/humble_tips/content/usando_la_linea_de_comandos/tutorial_usar_grep_para_buscar_texto_dentro_de_archivos_en_gnulinux.html)
+[Buscar dentro de los archivos](https://www.siteground.es/tutoriales/ssh/buscar-archivos-carpetas/)
