@@ -16,4 +16,7 @@ Consulta:
 `FROM tabla_a_consultar`
 `WHERE condición`
 
+`select nombre,apellidos, credito`
+`from clientes`
+`where credito < 800`
 
