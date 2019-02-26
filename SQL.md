@@ -9,9 +9,11 @@
 `FROM Clientes`
 `WHERE FECHA_DE_ALTA>´XX/XX/XXX´;`
 
-SELECT nombre_columna 
-(Identificación, Nombre, Apellidos)
-FROM tabla_a_consultar
-WHERE condición
+Consulta:
+
+`SELECT nombre_columna `
+`(Identificación, Nombre, Apellidos)`
+`FROM tabla_a_consultar`
+`WHERE condición`
 
 
