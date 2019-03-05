@@ -32,6 +32,7 @@ Cuando deseen conectarse por un puerto diferente al 22 recuerden, deben agregar 
 [Conexión remota por SSH](https://humitos.wordpress.com/2007/10/01/conexion-remota-por-ssh/)
 
 ## Configurar SSH por otro puerto y NO por el 22
+> Todo esto tienen que hacerlo con privilegios administrativos… bien sea como root, o usando sudo.
 
 1. Debemos obviamente tener SSH instalado en nuestro servidor (paquete openssh-server)
 
@@ -58,5 +59,3 @@ Esto en caso que usen Debian, Ubuntu, SolusOS, Mint. Si usan Arch sería:
 `/etc/rc.d/ssh restart`
 
 Y listo, ya tendrán SSH por otro puerto (9122 según el ejemplo que hemos usado acá)
-
-> Todo esto tienen que hacerlo con privilegios administrativos… bien sea como root, o usando sudo.
