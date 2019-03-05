@@ -15,4 +15,8 @@ Comprobar puertos por Telnet
 
 [Comprobar online puertos de un servidor](https://hidemyna.me/es/ports/)
 
+ssh -ppuerto root@ip 
+[Más información para comprobar puertos](https://donwebayuda.com/como-me-conecto-por-acceso-remoto-via-ssh-desde-mi-pc-windows/)
+
+
 
