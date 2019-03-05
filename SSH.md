@@ -18,5 +18,5 @@ Comprobar puertos por Telnet
 ssh -ppuerto root@ip 
 [Más información para comprobar puertos](https://donwebayuda.com/como-me-conecto-por-acceso-remoto-via-ssh-desde-mi-pc-windows/)
 
-
+[Conexión remota por SSH](https://humitos.wordpress.com/2007/10/01/conexion-remota-por-ssh/)
 
