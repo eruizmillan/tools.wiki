@@ -34,9 +34,9 @@ Cuando deseen conectarse por un puerto diferente al 22 recuerden, deben agregar 
 ## Configurar SSH por otro puerto y NO por el 22
 > Todo esto tienen que hacerlo con privilegios administrativos… bien sea como root, o usando sudo.
 
-1. Debemos obviamente tener SSH instalado en nuestro servidor (paquete openssh-server)
+### 1. Debemos obviamente tener SSH instalado en nuestro servidor (paquete openssh-server)
 
-2. Editemos el archivo /etc/ssh/sshd_config
+### 2. Editemos el archivo /etc/ssh/sshd_config
 
 Para esto en una terminal (como root) ponemos:
  
@@ -50,7 +50,7 @@ Le cambiamos el 22 por otro número, que sería el nuevo puerto, en este ejemplo
 
 `Port 9122`
 
-3. Ahora reiniciamos SSH para que lea la nueva configuración:
+### 3. Ahora reiniciamos SSH para que lea la nueva configuración
 
 `/etc/init.d/ssh restart`
 
