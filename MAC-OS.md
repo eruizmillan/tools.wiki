@@ -2,8 +2,8 @@ Como desactivar el sonido de inicio de un equipo Mac OS Esta configuración ser�
 
 Desactivar sonido inicio:
 
-´sudo nvram SystemAudioVolume=%80´
+`sudo nvram SystemAudioVolume=%80`
 
 Si deseamos volver a activar el sonido de inicio, sería de la siguiente forma:
 
-´sudo nvram -d SystemAudioVolume´
+`sudo nvram -d SystemAudioVolume`
