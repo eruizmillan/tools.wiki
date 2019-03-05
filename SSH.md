@@ -13,6 +13,16 @@ Comprobar puertos por Telnet
 
 `telnet 192.168.0.10 25`
 
+service ssh restart
+
+Si usan Arch sería:
+
+systemctl restart sshd
+
+Cuando deseen conectarse por un puerto diferente al 22 recuerden, deben agregar -p $PUERTO en la línea de conexión, algo así:
+
+ssh usuario@servidor -p 9122
+
 [Comprobar online puertos de un servidor](https://hidemyna.me/es/ports/)
 
 ssh -ppuerto root@ip 
