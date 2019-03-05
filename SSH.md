@@ -17,15 +17,16 @@ service ssh restart
 
 Si usan Arch sería:
 
-systemctl restart sshd
+`systemctl restart sshd`
 
 Cuando deseen conectarse por un puerto diferente al 22 recuerden, deben agregar -p $PUERTO en la línea de conexión, algo así:
 
-ssh usuario@servidor -p 9122
+`ssh usuario@servidor -p 9122`
 
 [Comprobar online puertos de un servidor](https://hidemyna.me/es/ports/)
 
-ssh -ppuerto root@ip 
+`ssh -ppuerto root@ip `
+
 [Más información para comprobar puertos](https://donwebayuda.com/como-me-conecto-por-acceso-remoto-via-ssh-desde-mi-pc-windows/)
 
 [Conexión remota por SSH](https://humitos.wordpress.com/2007/10/01/conexion-remota-por-ssh/)
