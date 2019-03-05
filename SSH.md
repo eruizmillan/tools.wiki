@@ -1,4 +1,4 @@
-Buscar palabras en directorio: 
+## Buscar palabras en directorio
 
 `grep -r "Creado por"`
 
@@ -9,7 +9,7 @@ Si no estás seguro del nombre del archivo o quieres buscar por un resultado par
 [Más comandos SSH](https://fortinux.gitbooks.io/humble_tips/content/usando_la_linea_de_comandos/tutorial_usar_grep_para_buscar_texto_dentro_de_archivos_en_gnulinux.html)
 [Buscar dentro de los archivos](https://www.siteground.es/tutoriales/ssh/buscar-archivos-carpetas/)
 
-Comprobar puertos por Telnet
+## Comprobar puertos por Telnet
 
 `telnet 192.168.0.10 25`
 
@@ -31,7 +31,7 @@ Cuando deseen conectarse por un puerto diferente al 22 recuerden, deben agregar 
 
 [Conexión remota por SSH](https://humitos.wordpress.com/2007/10/01/conexion-remota-por-ssh/)
 
-### Configurar SSH por otro puerto y NO por el 22
+## Configurar SSH por otro puerto y NO por el 22
 
 1. Debemos obviamente tener SSH instalado en nuestro servidor (paquete openssh-server)
 
