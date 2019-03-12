@@ -9,5 +9,13 @@ Abrir puertos:
 `./remotemysql.sh`
 
 Comprobar si el puerto está abierto a través de telnet: 
-$ telnet XX.XXX.XX.XX 3306 (Puerto)
+
+`$ telnet XX.XXX.XX.XX 3306 (Puerto)`
+
 Más info: https://support.plesk.com/hc/en-us/articles/213904365-How-to-enable-remote-access-to-MySQL-service-on-Plesk-server
+
+![Plesk](https://www.enriqueruiz.es/wp-content/mceclip0.png)
+
+Directivas Apache: Apache Mod_RewriteColocaremos la siguiente línea en la casilla:rewrite ^/$ https://midominio.com:8443/ permanent;Fuente: Plesk
+
+![Directiva Apache](https://www.enriqueruiz.es/wp-content/mceclip2.png)
