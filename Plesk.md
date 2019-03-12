@@ -20,4 +20,4 @@ Directivas Apache: Apache Mod_RewriteColocaremos la siguiente línea en la casil
 
 ![Directiva Apache](https://www.enriqueruiz.es/wp-content/mceclip2.png)
 
-Fuente: [https://support.plesk.com/hc/en-us/articles/115000522834-How-to-enable-Apache-or-Nginx-rewrite-rules-in-Plesk-](Plesk)
+Fuente: [Plesk](https://support.plesk.com/hc/en-us/articles/115000522834-How-to-enable-Apache-or-Nginx-rewrite-rules-in-Plesk)
