@@ -19,3 +19,5 @@ Más info: https://support.plesk.com/hc/en-us/articles/213904365-How-to-enable-r
 Directivas Apache: Apache Mod_RewriteColocaremos la siguiente línea en la casilla:rewrite ^/$ https://midominio.com:8443/ permanent;Fuente: Plesk
 
 ![Directiva Apache](https://www.enriqueruiz.es/wp-content/mceclip2.png)
+
+Fuente: [https://support.plesk.com/hc/en-us/articles/115000522834-How-to-enable-Apache-or-Nginx-rewrite-rules-in-Plesk-](Plesk)
