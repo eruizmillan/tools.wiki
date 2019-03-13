@@ -59,3 +59,47 @@ Esto en caso que usen Debian, Ubuntu, SolusOS, Mint. Si usan Arch sería:
 `/etc/rc.d/ssh restart`
 
 Y listo, ya tendrán SSH por otro puerto (9122 según el ejemplo que hemos usado acá)
+
+# ssh
+Cambiar permisos de usuario a través de SSH
+
+Reiniciar el servidor
+
+service ssh restart
+
+
+Como saber la versión de Python
+
+´/usr/bin/python -V´
+
+https://linuxconfig.org/check-python-version
+
+sudo systemctl restart 
+
+/etc/init.d/httpd start
+
+Cambio de Permisos de forma recursiva
+
+(Usuario)
+chown odoo sale_manager_own_clients -R
+
+(Grupo)
+chown :odoo sale_manager_own_clients -R
+
+Más info aquí: https://www.hostinger.es/tutoriales/cambiar-permisos-y-propietarios-linux-linea-de-comandos/
+https://webinoly.com/tutorial/ubuntu-user-port-ssh/
+
+Los servicios más comunes son: Apache, MySQL, correo, FTP y DNS.
+
+Para interactuar con ellos, podemos hacerlo a través del argumento service:
+
+service httpd start
+
+o directamente con su archivo init.d en el servidor
+
+/etc/init.d/httpd start
+
+Ambas opciones se utilizan de la misma forma y devuelven el mismo resultado. Por lo que se reduce a una cuestión de preferencia elegir cual utilizar.
+
+https://principiantedelinux.wordpress.com/2011/06/29/como-se-que-version-de-python-estoy-usando/
+
