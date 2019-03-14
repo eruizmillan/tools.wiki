@@ -20,3 +20,4 @@ Consulta:
 `from clientes`
 `where credito < 800`
 
+[Exportar datos de CSV a MySQL](https://programacion.net/articulo/exportar_datos_a_csv_con_php_y_mysql_1927)
