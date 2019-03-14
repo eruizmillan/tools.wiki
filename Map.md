@@ -10,4 +10,8 @@
 
 [Catálogo Gob Spain](https://datos.gob.es/en/catalogo/l02000011-playas-de-la-provincia-de-cadiz)
 
+[Profundización de la implementación de Mapas interactivos usando NewMapComponent dentro de un Cuadro de Mandos ](http://www.jortilles.com/mapas-ii/)
+
+[Mapas — d3-geo](https://d3-spanish.readthedocs.io/es/latest/basico/mapas.html)
+
 
