@@ -103,3 +103,25 @@ Ambas opciones se utilizan de la misma forma y devuelven el mismo resultado. Por
 
 https://principiantedelinux.wordpress.com/2011/06/29/como-se-que-version-de-python-estoy-usando/
 
+El comando du nos da la posibilidad de saber lo que pesan nuestras carpetas y ficheros.
+
+`du`
+
+El comando du, Disk Usage, nos muestra el espacio que ocupan todos los directorios a partir del directorio actual. El numero de la primera columna es el espacio ocupado por el directorio y esta expresado en kb.
+
+du archivo nos dice cuanto ocupa el archivo.
+du -s nos muestra únicamente el total.
+du -a muestra lo que ocupan los archivos, ademas de los directorios.
+du -h hace el listado, indicando la unidad (human readable).
+du -sh /home/linux Cuanto pesa el directorio /home/linux
+Otro comando muy recomendado es df para saber el espacio en disco.
+
+Para ver el espacio disponible de disco se usa el comando df
+
+`df -h`
+
+Para saber mas:
+
+man df
+man du
+
