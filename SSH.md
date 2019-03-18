@@ -125,3 +125,6 @@ Para saber mas:
 man df
 man du
 
+Ver tamaño de carpetas:
+
+`$ du -hs * | sort -nr | head -5`
