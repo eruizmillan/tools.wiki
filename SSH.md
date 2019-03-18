@@ -74,9 +74,9 @@ Como saber la versión de Python
 
 https://linuxconfig.org/check-python-version
 
-sudo systemctl restart 
+`sudo systemctl restart `
 
-/etc/init.d/httpd start
+`/etc/init.d/httpd start`
 
 Cambio de Permisos de forma recursiva
 
@@ -93,11 +93,11 @@ Los servicios más comunes son: Apache, MySQL, correo, FTP y DNS.
 
 Para interactuar con ellos, podemos hacerlo a través del argumento service:
 
-service httpd start
+`service httpd start`
 
 o directamente con su archivo init.d en el servidor
 
-/etc/init.d/httpd start
+`/etc/init.d/httpd start`
 
 Ambas opciones se utilizan de la misma forma y devuelven el mismo resultado. Por lo que se reduce a una cuestión de preferencia elegir cual utilizar.
 
