@@ -23,6 +23,14 @@ Si usan Arch sería:
 
 `du -sh *`
 
+Si quisiéramos ver los archivos desde el más pesado al más liviano (ordenados):
+
+`$  du -cs * | sort -nr`
+
+Si por ejemplo, quisiéramos ver los 3 archivos y carpetas más pesados:
+
+`$ du -csh * | sort -nr | head -3`
+
 Cuando deseen conectarse por un puerto diferente al 22 recuerden, deben agregar -p $PUERTO en la línea de conexión, algo así:
 
 `ssh usuario@servidor -p 9122`
