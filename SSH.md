@@ -19,6 +19,10 @@ Si usan Arch sería:
 
 `systemctl restart sshd`
 
+**Saber tamaño de directorios**
+
+`du -sh *`
+
 Cuando deseen conectarse por un puerto diferente al 22 recuerden, deben agregar -p $PUERTO en la línea de conexión, algo así:
 
 `ssh usuario@servidor -p 9122`
