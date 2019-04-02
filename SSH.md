@@ -149,3 +149,7 @@ Escuchar puertos de un servidor
 
 `netstat –tulpn | grep LISTEN`
 
+`lsof -i -P -n`
+
+[Más información](https://maslinux.es/3-maneras-de-comprobar-los-puertos-abiertos-en-gnulinux-con-los-respectivos-procesos-de-servicio/)
+
