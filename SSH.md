@@ -145,3 +145,7 @@ Ver tamaño de carpetas:
 
 `passwd`
 
+Escuchar puertos de un servidor
+
+`netstat –tulpn | grep LISTEN`
+
