@@ -140,3 +140,8 @@ man du
 Ver tamaño de carpetas:
 
 `$ du -hs * | sort -nr | head -5`
+
+[Cambiar la clave SSH root de linux](https://www.neoguias.com/cambiar-la-contrasena-en-linux-por-medio-de-ssh/)
+
+`passwd`
+
