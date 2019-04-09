@@ -1,3 +1,7 @@
+Instalar Plesk desde SSH centOS
+
+`sh <(curl https://autoinstall.plesk.com/plesk-installer || wget -O - https://autoinstall.plesk.com/plesk-installer)`
+
 Abrir puertos: 
 
 `wget https://support.plesk.com/hc/en-us/article_attachments/360017905094/remotemysql.zip`
