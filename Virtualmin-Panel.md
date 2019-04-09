@@ -2,3 +2,5 @@
 
 
 [Crear configuración DNS](https://www.youtube.com/watch?v=FPJjbRZHvrc)
+
+[Configuración DNS de dominios](https://blog.baehost.com/configuracion-dns-de-dominios-en-virtualmin/)
