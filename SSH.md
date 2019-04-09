@@ -153,3 +153,9 @@ Escuchar puertos de un servidor
 
 [Más información](https://maslinux.es/3-maneras-de-comprobar-los-puertos-abiertos-en-gnulinux-con-los-respectivos-procesos-de-servicio/)
 
+Actualizar centOS
+
+
+
+sh <(curl https://autoinstall.plesk.com/plesk-installer || wget -O - https://autoinstall.plesk.com/plesk-installer)
+
