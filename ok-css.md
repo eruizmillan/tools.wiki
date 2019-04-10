@@ -1,4 +1,4 @@
 
 Estilo superior header
 
-#undefined-sticky-wrapper, .main-header
+`#undefined-sticky-wrapper, .main-header`
