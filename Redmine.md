@@ -1,0 +1,10 @@
+[Plugin Redmine](http://www.redmine.org/plugins)
+
+[Plugin Kanban Redmine](https://www.scrumexpert.com/tools/scrum-and-kanban-plugins-for-redmine/)
+
+[Redmine Plugin Scrum](https://www.redmine.org/plugins/redmine_agile)
+
+[Plugin Agil Redmine](http://www.redmine.org/projects/redmine/wiki/pluginkanban)
+
+[Kanban Tools Redmine](https://www.redmine.org/plugins/kanbantool)
+
