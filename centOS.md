@@ -1,0 +1,12 @@
+
+[Apagar o reiniciar CentOS](https://www.pedrodelgado.es/2011/02/apagar-o-reinciar-centos.html)
+
+[Poner una instancia en modo de rescate](https://docs.ovh.com/es/public-cloud/poner_una_instancia_en_modo_de_rescate/)
+
+[Activar el modo de rescate en un VPS](https://docs.ovh.com/es/vps/rescue/)
+
+[CFDISK: PARTICIONANDO EL DISCO POR LÍNEA DE COMANDOS](https://juncotic.com/cfdisk-particionando-el-disco-por-cli/)
+
+[e2fsck](https://francisconi.org/linux/comandos/e2fsck)
+
+[cfdisk](https://francisconi.org/linux/comandos/cfdisk)
