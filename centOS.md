@@ -10,3 +10,5 @@
 [e2fsck](https://francisconi.org/linux/comandos/e2fsck)
 
 [cfdisk](https://francisconi.org/linux/comandos/cfdisk)
+
+[IPtables](https://www.digitalocean.com/community/tutorials/how-to-list-and-delete-iptables-firewall-rules)
