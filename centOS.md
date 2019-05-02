@@ -11,6 +11,8 @@
 
 [cfdisk](https://francisconi.org/linux/comandos/cfdisk)
 
+Desactivar MySQL en Firewall de Plesk
+
 [IPtables](https://www.digitalocean.com/community/tutorials/how-to-list-and-delete-iptables-firewall-rules)
 
 Error con CentOS 7 y puertos en Plesk: 
