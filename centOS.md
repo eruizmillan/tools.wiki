@@ -21,6 +21,6 @@ Después, restaurar:
 
 `service mariadb restart`
 
-[Más detalles de configuración de puertos centOS](https://support.plesk.com/hc/en-us/articles/213904365-How-to-enable-remote-access-to-MySQL-service-on-Plesk-server-)
+[Todos los pasos de configuración aquí](https://support.plesk.com/hc/en-us/articles/213904365-How-to-enable-remote-access-to-MySQL-service-on-Plesk-server-)
 
 [Configuración Puertos](https://docs.plesk.com/es-ES/onyx/administrator-guide/servidores-de-bases-de-datos/acceso-remoto-a-bases-de-datos.73509/)
