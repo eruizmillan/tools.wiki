@@ -17,6 +17,8 @@ Error con CentOS 7 y puertos en Plesk:
 
 `/etc/my.cnf`
 
+![](https://support.plesk.com/hc/article_attachments/360027503993/mceclip1.png)
+
 Después, restaurar: 
 
 `service mariadb restart`
