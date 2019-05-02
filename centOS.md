@@ -28,3 +28,5 @@ Después, restaurar:
 [Todos los pasos de configuración aquí](https://support.plesk.com/hc/en-us/articles/213904365-How-to-enable-remote-access-to-MySQL-service-on-Plesk-server-)
 
 [Configuración Puertos](https://docs.plesk.com/es-ES/onyx/administrator-guide/servidores-de-bases-de-datos/acceso-remoto-a-bases-de-datos.73509/)
+
+[Configuración de memoría MySQL](https://support.plesk.com/hc/en-us/articles/213414749-How-to-set-the-value-of-max-allowed-packet-or-wait-timeout-for-MySQL-on-a-Plesk-server-)
