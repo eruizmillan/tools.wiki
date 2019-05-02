@@ -12,3 +12,13 @@
 [cfdisk](https://francisconi.org/linux/comandos/cfdisk)
 
 [IPtables](https://www.digitalocean.com/community/tutorials/how-to-list-and-delete-iptables-firewall-rules)
+
+Error con CentOS 7 y puertos en Plesk: 
+
+`/etc/my.cnf`
+
+Después, restaurar: 
+
+`service mariadb restart`
+
+[Más detalles de configuración de puertos centOS](https://support.plesk.com/hc/en-us/articles/213904365-How-to-enable-remote-access-to-MySQL-service-on-Plesk-server-)
