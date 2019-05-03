@@ -1,4 +1,6 @@
 
+[Iso centOS](http://isoredirect.centos.org/centos/7/isos/x86_64/CentOS-7-x86_64-Minimal-1810.iso)
+
 [Apagar o reiniciar CentOS](https://www.pedrodelgado.es/2011/02/apagar-o-reinciar-centos.html)
 
 [Poner una instancia en modo de rescate](https://docs.ovh.com/es/public-cloud/poner_una_instancia_en_modo_de_rescate/)
