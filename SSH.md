@@ -157,7 +157,7 @@ Actualizar centOS
 
 sh <(curl https://autoinstall.plesk.com/plesk-installer || wget -O - https://autoinstall.plesk.com/plesk-installer)
 
-## Copia recursivo 
+## Copia recursiva
 
 ‘cp’ -rf  /mnt/extra-addons/  /usr/lib/python2.7/dist-packages/odoo/addons/
 
