@@ -6,3 +6,7 @@ Listas contenedores
 
 `docker ps`
 
+Listar DOCKER
+
+docker exec -it odoo /bin/bash
+
