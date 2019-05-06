@@ -10,3 +10,5 @@ Listar DOCKER
 
 docker exec -it odoo /bin/bash
 
+https://docs.docker.com/kitematic/userguide/
+
