@@ -27,3 +27,5 @@ Directivas Apache: Apache Mod_RewriteColocaremos la siguiente línea en la casil
 Fuente: [Plesk](https://support.plesk.com/hc/en-us/articles/115000522834-How-to-enable-Apache-or-Nginx-rewrite-rules-in-Plesk)
 
 [Reparar Plesk](https://docs.plesk.com/en-US/12.5/administrator-guide/plesk-administration/plesk-repair-utility.74649/)
+
+Repositorio para tener listado de aplicaciones en Plesk o Cpanel => [Installatron](https://installatron.com/plugin)
