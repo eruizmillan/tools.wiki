@@ -173,8 +173,8 @@ sh <(curl https://autoinstall.plesk.com/plesk-installer || wget -O - https://aut
 
 Cambiar permisos en archivos
 
-# find . -type d -exec chmod -R 0755 {} \;
+`find . -type d -exec chmod -R 0755 {} \;`
 
 Cambiar permisos en archivos
 
-# find . -type f -exec chmod -R 0644 {} \;
+`find . -type f -exec chmod -R 0644 {} \;`
