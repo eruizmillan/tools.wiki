@@ -165,3 +165,16 @@ sh <(curl https://autoinstall.plesk.com/plesk-installer || wget -O - https://aut
 
 `‘cp’ -rf  /mnt/extra-addons/  /usr/lib/python2.7/dist-packages/odoo/addons/`
 
+`plesk repair all domain.com`
+
+`plesk repair all domain.com -verbose -y`
+
+`plesk repair all domain.com -verbose -n`
+
+Cambiar permisos en archivos
+
+# find . -type d -exec chmod -R 0755 {} \;
+
+Cambiar permisos en archivos
+
+# find . -type f -exec chmod -R 0644 {} \;
