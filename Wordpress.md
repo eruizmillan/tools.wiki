@@ -8,3 +8,9 @@ require_once(ABSPATH.’wp-settings.php’);
 
 [Más información](http://www.wprecipes.com/change-the-default-media-upload-location-in-wordpress/)
 
+
+Configurar Plesk para evitar errores al subir imágenes desde la zona de galerías de Wordpress
+
+![](https://www.evernote.com/shard/s234/sh/59e789a4-e6cf-4daf-a1bd-11509179aed6/9582178bdbbeeb36/res/d667ded4-2659-4690-a65e-c53a5d90efa2/skitch.jpg)
+
+
