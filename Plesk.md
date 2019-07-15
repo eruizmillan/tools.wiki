@@ -29,3 +29,5 @@ Fuente: [Plesk](https://support.plesk.com/hc/en-us/articles/115000522834-How-to-
 [Reparar Plesk](https://docs.plesk.com/en-US/12.5/administrator-guide/plesk-administration/plesk-repair-utility.74649/)
 
 Repositorio para tener listado de aplicaciones en Plesk o Cpanel => [Installatron](https://installatron.com/plugin)
+
+[Cron de Plesk](https://talk.plesk.com/threads/set-default-php-version-for-command-line.345940/)
