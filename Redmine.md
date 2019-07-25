@@ -12,3 +12,7 @@ Password Docker Redmine:
 
 username: admin
 password: admin
+
+https://hub.docker.com/r/bitnami/redmine/
+
+https://github.com/sameersbn/docker-redmine
