@@ -8,3 +8,7 @@
 
 [Kanban Tools Redmine](https://www.redmine.org/plugins/kanbantool)
 
+Password Docker Redmine:
+
+username: admin
+password: admin
