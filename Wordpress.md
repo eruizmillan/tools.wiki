@@ -13,4 +13,11 @@ Configurar Plesk para evitar errores al subir imágenes desde la zona de galerí
 
 ![](https://www.evernote.com/shard/s234/sh/59e789a4-e6cf-4daf-a1bd-11509179aed6/9582178bdbbeeb36/res/d667ded4-2659-4690-a65e-c53a5d90efa2/skitch.jpg)
 
+## Configurar la visualización de errores desde PHP
+
+Localizamos el archivo: / httpdocs / wp-config.php
+
+Está línea de código `define('WP_DEBUG', true);` la cambiamos a define('WP_DEBUG', false);
+
+[Más información aquí](http://www.oscarabadfolgueira.com/ocultar-los-errores-avisos-php-wordpress/) 
 
