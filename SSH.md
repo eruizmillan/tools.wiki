@@ -199,8 +199,23 @@ Cambiar permisos en archivos
 
 unzip 
 Descomprimir archivos: https://latincloud.com/ayuda/como-descomprimir-archivos-o-directorios-usando-ssh/
+https://cosasdeprovecho.es/2018/10/13/comandos-para-comprimir-y-descomprimir-archivos-via-terminal-ssh-con-servidor-linux/
 
 unzip archivo.zip -d
 
+Mover archivos
+https://www.juliocesarpena.com/tutoriales-web/79-web/144-como-mover-y-copiar-archivos-via-ssh
+https://ed.team/blog/mover-copiar-y-renombrar-directorios-en-linux
+
+[Eliminar archivos](https://www.infomaniak.com/es/asistencia/faq/2032/borrar-un-directorioarchivo-mediante-ssh-que-no-se-puede-eliminar-a-traves-de-ftp) 
+
+Copiar archivos o directorio
+https://chitoraspberrypi.blogspot.com/2018/01/copiar-un-archivo-o-directorio-con-ssh.html
+
+`rm NombreDelFichero.php NombreDelFichero.txt`
+
+[Comandos CURL](https://maslinux.es/como-usar-el-comando-curl-para-subir-y-descargar-archivos-sin-interaccion-del-usuario/)
+
 Más info: 
 http://www.alcancelibre.org/staticpages/index.php/como-chown-chgrp
+[Descomprimir archivos](https://www.elcodigofuente.com/comandos-comprimir-descomprimir-archivos-via-ssh-250/)
