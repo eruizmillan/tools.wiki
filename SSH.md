@@ -186,3 +186,9 @@ Crear carpeta
 Copiar archivo en carpeta
 
 `wget`
+
+Ejemplo: wget https://github.com/akabekobeko/redmine-theme-minimalflat2/releases/download/v1.6.1/minimalflat2-1.6.1.zip
+
+Ver permisos de carpetas
+
+`ls -l`
