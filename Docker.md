@@ -14,5 +14,9 @@ https://docs.docker.com/kitematic/userguide/
 
 Restaurar instancia de Docker contenedor "Redmine"
 
-docker restart redmine
+`docker restart redmine`
+
+[Restaurar los servicios Apache](https://stackoverflow.com/questions/31240965/how-to-restart-redmine)
+
+`service httpd restart`
 
