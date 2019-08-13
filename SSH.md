@@ -96,11 +96,13 @@ https://linuxconfig.org/check-python-version
 
 Cambio de Permisos de forma recursiva
 
+[Cambiar permisos chwn](https://www.hostinger.es/tutoriales/cambiar-permisos-y-propietarios-linux-linea-de-comandos/)
+
 (Usuario)
-chown odoo sale_manager_own_clients -R
+`chown odoo sale_manager_own_clients -R`
 
 (Grupo)
-chown :odoo sale_manager_own_clients -R
+`chown :odoo sale_manager_own_clients -R`
 
 Más info aquí: https://www.hostinger.es/tutoriales/cambiar-permisos-y-propietarios-linux-linea-de-comandos/
 https://webinoly.com/tutorial/ubuntu-user-port-ssh/
@@ -138,8 +140,8 @@ Para ver el espacio disponible de disco se usa el comando df
 
 Para saber mas:
 
-man df
-man du
+`man df`
+`man du`
 
 Ver tamaño de carpetas:
 
@@ -179,7 +181,7 @@ Cambiar permisos en archivos
 
 `find . -type f -exec chmod -R 0644 {} \;`
 
-Crear carpeta
+[Crear carpeta](rmdir NombreDelFichero/)
 
 `mkdir myDirectory`
 
