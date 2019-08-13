@@ -182,3 +182,7 @@ Cambiar permisos en archivos
 Crear carpeta
 
 `mkdir myDirectory`
+
+Copiar archivo en carpeta
+
+`wget`
