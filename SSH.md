@@ -192,3 +192,7 @@ Ejemplo: wget https://github.com/akabekobeko/redmine-theme-minimalflat2/releases
 Ver permisos de carpetas
 
 `ls -l`
+
+Cambiar permisos en archivos
+
+`chown usuario:grupo archivo.txt`
