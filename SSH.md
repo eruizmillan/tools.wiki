@@ -201,3 +201,6 @@ unzip
 Descomprimir archivos: https://latincloud.com/ayuda/como-descomprimir-archivos-o-directorios-usando-ssh/
 
 unzip archivo.zip -d
+
+Más info: 
+http://www.alcancelibre.org/staticpages/index.php/como-chown-chgrp
