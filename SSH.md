@@ -178,3 +178,7 @@ Cambiar permisos en archivos
 Cambiar permisos en archivos
 
 `find . -type f -exec chmod -R 0644 {} \;`
+
+Crear carpeta
+
+`mkdir myDirectory`
