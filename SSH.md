@@ -196,3 +196,8 @@ Ver permisos de carpetas
 Cambiar permisos en archivos
 
 `chown usuario:grupo archivo.txt`
+
+unzip 
+Descomprimir archivos: https://latincloud.com/ayuda/como-descomprimir-archivos-o-directorios-usando-ssh/
+
+unzip archivo.zip -d
