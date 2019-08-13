@@ -2,11 +2,11 @@ Reiniciar el servicio de Docker
 
 `docker-machine restart`
 
-Listas contenedores
+Listas contenedores en Dockr
 
 `docker ps`
 
-Listar DOCKER
+Acceder a un contenedor, en el ejemplo, el nombre del contenedor es "Odoo"
 
 docker exec -it odoo /bin/bash
 
