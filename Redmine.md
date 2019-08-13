@@ -16,3 +16,5 @@ password: admin
 https://hub.docker.com/r/bitnami/redmine/
 
 https://github.com/sameersbn/docker-redmine
+
+[Redmine en Docker](https://stackoverflow.com/questions/43424994/install-redmine-plug-in-using-docker-container)
