@@ -8,6 +8,10 @@
 
 [Kanban Tools Redmine](https://www.redmine.org/plugins/kanbantool)
 
+[Theme](http://www.redmine.org/projects/redmine/wiki/Theme_List)
+
+[Mejor Theme](https://github.com/akabekobeko/redmine-theme-minimalflat2/releases)
+
 Password Docker Redmine:
 
 username: admin
