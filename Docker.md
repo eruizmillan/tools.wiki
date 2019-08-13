@@ -12,3 +12,7 @@ docker exec -it odoo /bin/bash
 
 https://docs.docker.com/kitematic/userguide/
 
+Restaurar instancia de Docker contenedor "Redmine"
+
+docker restart redmine
+
