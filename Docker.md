@@ -1,3 +1,5 @@
+[Guía general de Docker](https://docs.docker.com/kitematic/userguide/)
+
 Reiniciar el servicio de Docker
 
 `docker-machine restart`
@@ -9,8 +11,6 @@ Listas contenedores en Dockr
 Acceder a un contenedor, en el ejemplo, el nombre del contenedor es "Odoo"
 
 docker exec -it odoo /bin/bash
-
-https://docs.docker.com/kitematic/userguide/
 
 Restaurar instancia de Docker contenedor "Redmine"
 
