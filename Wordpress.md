@@ -21,3 +21,4 @@ Está línea de código `define('WP_DEBUG', true);` la cambiamos a define('WP_DE
 
 [Más información aquí](http://www.oscarabadfolgueira.com/ocultar-los-errores-avisos-php-wordpress/) 
 
+[Deshabilitar Plugin sin acceso a Backend](https://kinsta.com/es/base-de-conocimiento/deshabilitar-los-plugins-de-wordpress/)
