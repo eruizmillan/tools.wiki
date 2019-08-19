@@ -20,3 +20,6 @@ Restaurar instancia de Docker contenedor "Redmine"
 
 `service httpd restart`
 
+Para abrir un archivo, por ejemplo: "appveyor.yml": 
+
+cat -n appveyor.yml
