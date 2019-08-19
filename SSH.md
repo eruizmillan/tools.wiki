@@ -92,6 +92,8 @@ https://linuxconfig.org/check-python-version
 
 `sudo systemctl restart `
 
+[Abrir archivo desde terminal](https://computernewage.com/2013/05/14/como-leer-archivos-de-texto-desde-la-terminal-de-linux/)
+
 `/etc/init.d/httpd start`
 
 Cambio de Permisos de forma recursiva
