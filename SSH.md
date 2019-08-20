@@ -225,3 +225,9 @@ http://www.alcancelibre.org/staticpages/index.php/como-chown-chgrp
 [Descomprimir archivos](https://www.elcodigofuente.com/comandos-comprimir-descomprimir-archivos-via-ssh-250/)
 
 [Acceder Base de Datos SQLite](https://www.linuxito.com/gnu-linux/nivel-medio/90-como-acceder-a-bases-de-datos-sqlite)
+
+Editar archivos
+
+`vim`
+
+Para insertar/modificar el archivo, marcamos "i" y para salir, pulsamos ":wq"
