@@ -226,7 +226,7 @@ http://www.alcancelibre.org/staticpages/index.php/como-chown-chgrp
 
 [Acceder Base de Datos SQLite](https://www.linuxito.com/gnu-linux/nivel-medio/90-como-acceder-a-bases-de-datos-sqlite)
 
-Editar archivos
+Editar archivos [Instalar VIM](https://www.vicolinker.net/docker-instalar-un-editor-en-el-contenedor-vim/amp/)
 
 `vim`
 
