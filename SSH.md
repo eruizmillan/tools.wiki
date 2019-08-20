@@ -230,4 +230,4 @@ Editar archivos
 
 `vim`
 
-Para insertar/modificar el archivo, marcamos "i" y para salir, pulsamos ":wq"
+Para insertar/modificar el archivo, marcamos "i" y para salir, pulsamos ":wq" [Más comandos aquí](https://help.dreamhost.com/hc/en-us/articles/115006413028-Creating-and-editing-a-file-via-SSH)
