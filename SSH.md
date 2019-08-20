@@ -231,3 +231,11 @@ Editar archivos
 `vim`
 
 Para insertar/modificar el archivo, marcamos "i" y para salir, pulsamos ":wq" [Más comandos aquí](https://help.dreamhost.com/hc/en-us/articles/115006413028-Creating-and-editing-a-file-via-SSH)
+
+`:q! : Forces the editor to exit without saving.`
+`:w : Saves the changes that have been made to the file.`
+`:wq : Saves the changes that have been made to the file and then exits.`
+`:# : Where # is a number - Brings you to line number #`
+`:$ : Brings you to the last line of the file`
+`:0 : Brings you to the first line of the file`
+`:/word : This will search for the string "word" in the file. By pressing "n" you can view the other search result.`
