@@ -1,6 +1,7 @@
 [Guía general de Docker](https://docs.docker.com/kitematic/userguide/)
 
 [Comandos útiles de Docker](https://danielcastanera.com/comandos-utiles-en-docker/)
+https://www.returngis.net/2019/02/gestionar-los-datos-de-tus-contenedores-de-docker/
 
 Reiniciar el servicio de Docker
 
