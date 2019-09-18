@@ -248,3 +248,11 @@ Para insertar/modificar el archivo, marcamos "i" y para salir, pulsamos ":wq" [M
 `:/word : This will search for the string "word" in the file. By pressing "n" you can view the other search result.`
 
 [Editar con NANO](https://www.aemilius.net/ayuda/articulos/comandos-ssh-shell-telnet-frecuentes.html#3)
+
+##Usar las funciones de composer: 
+
+Se hace directamente desde terminal SSH
+
+https://getcomposer.org/doc/articles/troubleshooting.md#proc-open-fork-failed-error
+
+Modificar la SWAP
