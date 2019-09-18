@@ -1,3 +1,16 @@
+Cambio de Permisos de forma recursiva
+
+[Cambiar permisos chwn](https://www.hostinger.es/tutoriales/cambiar-permisos-y-propietarios-linux-linea-de-comandos/)
+
+(Usuario)
+`chown odoo sale_manager_own_clients -R`
+
+(Grupo)
+`chown :odoo sale_manager_own_clients -R`
+
+Más info aquí: https://www.hostinger.es/tutoriales/cambiar-permisos-y-propietarios-linux-linea-de-comandos/
+https://webinoly.com/tutorial/ubuntu-user-port-ssh/
+
 ## Buscar palabras en directorio
 
 `grep -r "Creado por"`
@@ -96,18 +109,6 @@ https://linuxconfig.org/check-python-version
 
 `/etc/init.d/httpd start`
 
-Cambio de Permisos de forma recursiva
-
-[Cambiar permisos chwn](https://www.hostinger.es/tutoriales/cambiar-permisos-y-propietarios-linux-linea-de-comandos/)
-
-(Usuario)
-`chown odoo sale_manager_own_clients -R`
-
-(Grupo)
-`chown :odoo sale_manager_own_clients -R`
-
-Más info aquí: https://www.hostinger.es/tutoriales/cambiar-permisos-y-propietarios-linux-linea-de-comandos/
-https://webinoly.com/tutorial/ubuntu-user-port-ssh/
 
 Los servicios más comunes son: Apache, MySQL, correo, FTP y DNS.
 
